@@ -53,17 +53,40 @@ nav a:hover {
     color: #d4af37;
 }
 
+/* HOME SECTION */
+
 .hero {
     min-height: 85vh;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
     padding: 70px 8%;
     background: radial-gradient(
         ellipse at top right,
         #382b16, #090909 65%
     );
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image {
+    flex: 0 1 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 .tag {
@@ -73,14 +96,14 @@ nav a:hover {
 }
 
 .hero h1 {
-    font-size: clamp(48px, 10vw, 130px);
+    font-size: clamp(42px, 7.5vw, 115px);
     line-height: 1.1;
     letter-spacing: 5px;
     margin: 20px 0;
 }
 
 .hero h2 {
-    font-size: clamp(22px, 4vw, 38px);
+    font-size: clamp(22px, 3vw, 38px);
 }
 
 .hero p {
@@ -102,6 +125,8 @@ nav a:hover {
 .btn:hover {
     background: #f0ce65;
 }
+
+/* CONTENT SECTIONS */
 
 section.content {
     padding: 75px 8%;
@@ -160,7 +185,39 @@ footer {
     font-size: 13px;
 }
 
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        gap: 30px;
+        padding: 50px 6%;
+    }
+
+    .hero-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .profile-photo {
+        width: 85%;
+        max-width: 320px;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 75px);
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+
 @media (max-width: 600px) {
+
     nav {
         justify-content: center;
         text-align: center;
@@ -181,6 +238,7 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
@@ -193,6 +251,7 @@ footer {
         transform: none;
     }
 }
+
 </style>
 </head>
 
@@ -200,6 +259,7 @@ footer {
 
 <nav>
     <div class="logo">DANISH.</div>
+
     <div>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -209,26 +269,46 @@ footer {
     </div>
 </nav>
 
+<!-- HOME -->
+
 <header class="hero" id="home">
-    
-<img src="danish.png" alt="Danish" class="profile-photo">
 
-    <div class="tag">VISUAL STORYTELLER</div>
+    <div class="hero-text">
 
-    <h1>DANISH</h1>
+        <div class="tag">VISUAL STORYTELLER</div>
 
-    <h2>Video Editor & Filmmaker</h2>
+        <h1>DANISH</h1>
 
-    <p>
-        Every Frame Tells a Story.<br>
-        Based in Bhopal, India.
-    </p>
+        <h2>Video Editor & Filmmaker</h2>
 
-    <a class="btn" href="#work">Explore My Work</a>
+        <p>
+            Every Frame Tells a Story.<br>
+            Based in Bhopal, India.
+        </p>
+
+        <a class="btn" href="#work">
+            Explore My Work
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="danish.png"
+             alt="Danish"
+             class="profile-photo">
+
+    </div>
+
 </header>
 
+<!-- ABOUT -->
+
 <section class="content" id="about">
-    <h2 class="heading">About <span class="gold">Me</span></h2>
+
+    <h2 class="heading">
+        About <span class="gold">Me</span>
+    </h2>
 
     <p class="description">
         I am Danish, an aspiring video editor and filmmaker
@@ -238,12 +318,19 @@ footer {
         I am passionate about visual storytelling,
         filmmaking and creative technology.
     </p>
+
 </section>
 
+<!-- SKILLS -->
+
 <section class="content" id="skills">
-    <h2 class="heading">My <span class="gold">Skills</span></h2>
+
+    <h2 class="heading">
+        My <span class="gold">Skills</span>
+    </h2>
 
     <div class="grid">
+
         <div class="card">
             <h3>Video Editing</h3>
             <p>Adobe Premiere Pro, cutting, transitions,
@@ -267,13 +354,21 @@ footer {
             <p>Basic audio editing and live theatre
             sound management.</p>
         </div>
+
     </div>
+
 </section>
 
+<!-- WORK -->
+
 <section class="content" id="work">
-    <h2 class="heading">Selected <span class="gold">Work</span></h2>
+
+    <h2 class="heading">
+        Selected <span class="gold">Work</span>
+    </h2>
 
     <div class="grid">
+
         <div class="card">
             <h3>01 — Street Plays</h3>
             <p>Worked on four street-play video projects.</p>
@@ -301,17 +396,25 @@ footer {
             <p>Sound and music preparation and
             live performance sound management.</p>
         </div>
+
     </div>
 
     <a class="btn"
        href="https://sites.google.com/view/progenz/home"
-       target="_blank" rel="noopener noreferrer">
+       target="_blank"
+       rel="noopener noreferrer">
        View Existing Portfolio
     </a>
+
 </section>
 
+<!-- CONTACT -->
+
 <section class="content" id="contact">
-    <h2 class="heading">Let's <span class="gold">Connect</span></h2>
+
+    <h2 class="heading">
+        Let's <span class="gold">Connect</span>
+    </h2>
 
     <p class="description">
         Open to video editing, filmmaking and
@@ -319,6 +422,7 @@ footer {
     </p>
 
     <p>Bhopal, Madhya Pradesh, India.</p>
+
 </section>
 
 <footer>
