@@ -249,85 +249,8 @@ section.content {
     margin-top: 8px;
 }
 
-/* PROJECT CARDS */
+article{display:grid;grid-template-columns:1fr 2fr;gap:12px;padding:24px 0;border-top:1px solid #333;align-items:center}article h3{color:#d4af37}article p{color:#ccc}#work .video-container{max-width:960px;border-radius:12px;overflow:hidden}nav>div:last-child{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}nav a{margin:0} @media(max-width:600px){article{display:block}nav a{margin:0!important}.hero h1{letter-spacing:2px}}
 
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(min(100%, 280px), 1fr)
-    );
-    gap: 25px;
-    margin-top: 25px;
-}
-
-.project-card {
-    background: #151515;
-    border: 1px solid #303030;
-    border-radius: 10px;
-    overflow: hidden;
-    transition: 0.3s;
-}
-
-.project-card:hover {
-    border-color: #d4af37;
-    transform: translateY(-6px);
-}
-
-.project-preview {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: linear-gradient(
-        135deg, #252525, #101010
-    );
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    border-bottom: 1px solid #303030;
-}
-
-.project-icon {
-    font-size: 48px;
-    color: #d4af37;
-}
-
-.preview-text {
-    color: #999999;
-    font-size: 11px;
-    letter-spacing: 3px;
-    margin-top: 10px;
-}
-
-.project-preview img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.project-info {
-    padding: 25px;
-}
-
-.project-info h3 {
-    color: #d4af37;
-    margin-bottom: 10px;
-    font-size: 20px;
-}
-
-.project-info p {
-    color: #bbbbbb;
-    font-size: 14px;
-}
-
-.coming-soon {
-    display: inline-block;
-    margin-top: 15px;
-    color: #999999;
-    font-size: 11px;
-    letter-spacing: 1px;
-}
-
-/* CONTACT */
 
 .contact-box {
     background: #151515;
@@ -471,7 +394,7 @@ footer {
         <h2>Video Editor & Filmmaker</h2>
 
         <p>
-            Every Frame Tells a Story.<br>
+            Street theatre, podcasts and short films.<br>
             Based in Bhopal, India.
         </p>
 
@@ -508,12 +431,10 @@ footer {
     </h2>
 
     <p class="description">
-        I am Danish, an aspiring video editor and filmmaker
-        based in Bhopal, India. I have practical experience
+        I’m Danish, a video editor and filmmaker based in Bhopal. I learned to edit through projects with ILM and ILM Yuva Mandal, from street plays to conversations recorded for Unfiltered GenZ. I have practical experience
         in video editing, mobile videography, short film
         production, podcasts and theatre sound management.
-        I am passionate about visual storytelling,
-        filmmaking and creative technology.
+        On two short films, I assisted the art department and followed the crew behind the scenes. I’m currently studying through NIOS and learning web development.
     </p>
 
 </section>
@@ -530,7 +451,7 @@ footer {
 
         <div class="card">
             <h3>Video Editing</h3>
-            <p>Adobe Premiere Pro, cutting, transitions,
+            <p>Adobe Premiere Pro 2024, Media Encoder, cutting, transitions,
             text animation and subtitles.</p>
         </div>
 
@@ -564,221 +485,20 @@ footer {
         Selected <span class="gold">Work</span>
     </h2>
 
-    <p class="description">
-        Explore selected videos, creative projects,
-        filmmaking and production experiences.
-    </p>
-
-    <!-- FEATURED YOUTUBE VIDEO -->
-
-    <div class="featured-video">
-
-        <div class="video-container">
-
-            <iframe
-                src="https://www.youtube-nocookie.com/embed/YdPCNIrlp2c"
-                title="Featured YouTube Video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen>
-            </iframe>
-
-        </div>
-
-        <div class="video-info">
-
-            <h3>Featured Video</h3>
-
-            <p>
-                Explore the featured video on YouTube.
-            </p>
-
-            <a class="btn-outline"
-               href="https://youtu.be/YdPCNIrlp2c"
-               target="_blank"
-               rel="noopener noreferrer">
-               Watch on YouTube
-            </a>
-
-        </div>
-
-    </div>
-
-    <h2 class="heading">
-        My <span class="gold">Projects</span>
-    </h2>
-
-    <div class="project-grid">
-
-        <!-- PROJECT 01 -->
-
-        <div class="project-card">
-
-            <div class="project-preview">
-                <div class="project-icon">🎭</div>
-                <div class="preview-text">
-                    PROJECT PREVIEW
-                </div>
-            </div>
-
-            <div class="project-info">
-                <h3>01 — Street Plays</h3>
-                <p>
-                    Worked on four street-play
-                    video projects.
-                </p>
-                <span class="coming-soon">
-                    PREVIEW COMING SOON
-                </span>
-            </div>
-
-        </div>
-
-        <!-- PROJECT 02 -->
-
-        <div class="project-card">
-
-            <div class="project-preview">
-                <div class="project-icon">🎬</div>
-                <div class="preview-text">
-                    PROJECT PREVIEW
-                </div>
-            </div>
-
-            <div class="project-info">
-                <h3>02 — Short Films</h3>
-                <p>
-                    Practical Art Department experience
-                    in two short-film projects.
-                </p>
-                <span class="coming-soon">
-                    PREVIEW COMING SOON
-                </span>
-            </div>
-
-        </div>
-
-        <!-- PROJECT 03 -->
-
-        <div class="project-card">
-
-            <div class="project-preview">
-                <div class="project-icon">🎙️</div>
-                <div class="preview-text">
-                    PROJECT PREVIEW
-                </div>
-            </div>
-
-            <div class="project-info">
-                <h3>03 — Podcasts</h3>
-                <p>
-                    Video content creation and editing
-                    for Unfiltered GenZ.
-                </p>
-                <span class="coming-soon">
-                    PREVIEW COMING SOON
-                </span>
-            </div>
-
-        </div>
-
-        <!-- PROJECT 04 -->
-
-        <div class="project-card">
-
-            <div class="project-preview">
-                <div class="project-icon">📹</div>
-                <div class="preview-text">
-                    PROJECT PREVIEW
-                </div>
-            </div>
-
-            <div class="project-info">
-                <h3>04 — Event Videos</h3>
-                <p>
-                    Event video production
-                    and mobile videography.
-                </p>
-                <span class="coming-soon">
-                    PREVIEW COMING SOON
-                </span>
-            </div>
-
-        </div>
-
-        <!-- PROJECT 05 -->
-
-        <div class="project-card">
-
-            <div class="project-preview">
-                <div class="project-icon">🎧</div>
-                <div class="preview-text">
-                    PROJECT PREVIEW
-                </div>
-            </div>
-
-            <div class="project-info">
-                <h3>05 — Theatre</h3>
-                <p>
-                    Sound and music preparation
-                    and live performance sound management.
-                </p>
-                <span class="coming-soon">
-                    PREVIEW COMING SOON
-                </span>
-            </div>
-
-        </div>
-
-        <!-- PROJECT 06 -->
-
-        <div class="project-card">
-
-            <div class="project-preview">
-                <div class="project-icon">🎥</div>
-                <div class="preview-text">
-                    UPCOMING PROJECTS
-                </div>
-            </div>
-
-            <div class="project-info">
-                <h3>06 — Upcoming Projects</h3>
-                <p>
-                    Space for future creative projects
-                    and filmmaking experiences.
-                </p>
-                <span class="coming-soon">
-                    COMING SOON
-                </span>
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- PORTFOLIO AND YOUTUBE LINKS -->
-
-    <div class="button-group">
-
-        <a class="btn"
-           href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g"
-           target="_blank"
-           rel="noopener noreferrer">
-           Visit YouTube Channel
-        </a>
-
-        <a class="btn-outline"
-           href="https://sites.google.com/view/progenz/home"
-           target="_blank"
-           rel="noopener noreferrer">
-           View Existing Portfolio
-        </a>
-
-    </div>
-
-</section>
-
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/YdPCNIrlp2c" title="Featured video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<div class="button-group"><a class="btn" href="https://youtu.be/YdPCNIrlp2c">Watch on YouTube ↗</a><a class="btn-outline" href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g">Visit YouTube Channel ↗</a></div>
+<h2 class="heading" style="margin-top:60px">Project <span class="gold">Experience</span></h2>
+<article><h3>Street Plays</h3><p>Worked on four street-play
+                    video projects.</p></article>
+<article><h3>Short Films</h3><p>Practical Art Department experience
+                    in two short-film projects.</p></article>
+<article><h3>Podcasts</h3><p>Video content creation and editing
+                    for Unfiltered GenZ.</p></article>
+<article><h3>Event Videos</h3><p>Event video production
+                    and mobile videography.</p></article>
+<article><h3>Theatre</h3><p>Sound and music preparation
+                    and live performance sound management.</p></article></section>
+<!-- GALLERY -->
 <!-- CONTACT -->
 
 <section class="content" id="contact">
@@ -804,8 +524,9 @@ footer {
            href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g"
            target="_blank"
            rel="noopener noreferrer">
-           Visit YouTube Channel
+           YouTube Channel ↗
         </a>
+        <a class="btn-outline" href="https://github.com/selkuvo">GitHub Profile ↗</a>
 
     </div>
 
