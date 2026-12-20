@@ -2,50 +2,327 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DANISH | Video Editor & Filmmaker</title>
-    <style>
-        body {
-            margin: 0;
-            background: #090909;
-            color: white;
-            font-family: Arial, sans-serif;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANISH | Video Editor & Filmmaker</title>
 
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 24px;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        h1 {
-            font-size: clamp(55px, 12vw, 120px);
-            letter-spacing: 8px;
-            margin: 0;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        h2 {
-            color: #d4af37;
-            font-size: 20px;
-        }
+body {
+    background: #090909;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
 
-        p {
-            color: #aaaaaa;
-        }
-    </style>
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 22px 7%;
+    background: #101010;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #d4af37;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 70px 8%;
+    background: radial-gradient(
+        ellipse at top right,
+        #382b16, #090909 65%
+    );
+}
+
+.tag {
+    color: #d4af37;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 10vw, 130px);
+    line-height: 1.1;
+    letter-spacing: 5px;
+    margin: 20px 0;
+}
+
+.hero h2 {
+    font-size: clamp(22px, 4vw, 38px);
+}
+
+.hero p {
+    color: #aaaaaa;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #090909;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background: #f0ce65;
+}
+
+section.content {
+    padding: 75px 8%;
+    border-bottom: 1px solid #252525;
+}
+
+.heading {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 25px;
+}
+
+.gold {
+    color: #d4af37;
+}
+
+.description {
+    color: #bbbbbb;
+    max-width: 800px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 250px), 1fr)
+    );
+    gap: 20px;
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #303030;
+    padding: 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #d4af37;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bbbbbb;
+    font-size: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #999999;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    section.content {
+        padding: 50px 6%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+</style>
 </head>
+
 <body>
-    <section class="hero">
-        <h1>DANISH</h1>
-        <h2>Video Editor & Filmmaker</h2>
-        <p>Learn More. Create More. Improve Every Day.</p>
-        <p>Bhopal, India</p>
-    </section>
+
+<nav>
+    <div class="logo">DANISH.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <div class="tag">VISUAL STORYTELLER</div>
+
+    <h1>DANISH</h1>
+
+    <h2>Video Editor & Filmmaker</h2>
+
+    <p>
+        Every Frame Tells a Story.<br>
+        Based in Bhopal, India.
+    </p>
+
+    <a class="btn" href="#work">Explore My Work</a>
+</header>
+
+<section class="content" id="about">
+    <h2 class="heading">About <span class="gold">Me</span></h2>
+
+    <p class="description">
+        I am Danish, an aspiring video editor and filmmaker
+        based in Bhopal, India. I have practical experience
+        in video editing, mobile videography, short film
+        production, podcasts and theatre sound management.
+        I am passionate about visual storytelling,
+        filmmaking and creative technology.
+    </p>
+</section>
+
+<section class="content" id="skills">
+    <h2 class="heading">My <span class="gold">Skills</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Video Editing</h3>
+            <p>Adobe Premiere Pro, cutting, transitions,
+            text animation and subtitles.</p>
+        </div>
+
+        <div class="card">
+            <h3>Content Creation</h3>
+            <p>YouTube videos, podcasts, Instagram Reels
+            and Shorts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Filmmaking</h3>
+            <p>Mobile videography, basic camera work,
+            Art Department and behind-the-scenes experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sound & Music</h3>
+            <p>Basic audio editing and live theatre
+            sound management.</p>
+        </div>
+    </div>
+</section>
+
+<section class="content" id="work">
+    <h2 class="heading">Selected <span class="gold">Work</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>01 — Street Plays</h3>
+            <p>Worked on four street-play video projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>02 — Short Films</h3>
+            <p>Practical Art Department experience
+            in two short-film projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>03 — Podcasts</h3>
+            <p>Video content creation and editing
+            for Unfiltered GenZ.</p>
+        </div>
+
+        <div class="card">
+            <h3>04 — Event Videos</h3>
+            <p>Event video production and mobile videography.</p>
+        </div>
+
+        <div class="card">
+            <h3>05 — Theatre</h3>
+            <p>Sound and music preparation and
+            live performance sound management.</p>
+        </div>
+    </div>
+
+    <a class="btn"
+       href="https://sites.google.com/view/progenz/home"
+       target="_blank" rel="noopener noreferrer">
+       View Existing Portfolio
+    </a>
+</section>
+
+<section class="content" id="contact">
+    <h2 class="heading">Let's <span class="gold">Connect</span></h2>
+
+    <p class="description">
+        Open to video editing, filmmaking and
+        creative collaboration opportunities.
+    </p>
+
+    <p>Bhopal, Madhya Pradesh, India.</p>
+</section>
+
+<footer>
+    © 2026 DANISH | Video Editor & Filmmaker
+    <br>
+    Learn More. Create More. Improve Every Day.
+</footer>
+
 </body>
 </html>
