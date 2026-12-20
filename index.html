@@ -3,77 +3,17 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Danish — Video Editor &amp; Filmmaker in Bhopal</title>
 <meta name="description" content="Danish’s video editing and film portfolio. Street theatre, podcasts, short films and live sound in Bhopal, India.">
-<style>
-*{box-sizing:border-box}
-:root{color-scheme:dark;--purple:#b295ff;--line:#292534}
-html{scroll-behavior:smooth}
-body{margin:0;background:#06050b;color:#faf9ff;font:17px/1.65 Arial,sans-serif}
-a{color:inherit;text-decoration:none}
-a:hover,.gold,article h3{color:var(--purple)}
-:focus-visible{outline:3px solid #b295ff;outline-offset:5px}
-header{background:radial-gradient(ellipse 18% 22% at 0 0,#5231a580,transparent),#040309}
-nav,.stage,.content,footer{width:min(86%,1220px);margin:auto}
-nav,.links,.social,.button-group{display:flex;align-items:center;gap:clamp(16px,3vw,48px)}
-nav{height:90px;justify-content:space-between;font-size:15px;font-weight:600}
-.brand{font-size:23px;letter-spacing:-1px}
-.brand span{color:var(--purple)}
-.stage{position:relative;height:clamp(550px,min(82svh,60vw),820px)}
-.portrait{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;max-width:76%;aspect-ratio:1;pointer-events:none}
-.portrait:before{content:"";position:absolute;inset:0 -12%;background:radial-gradient(ellipse 42% 44% at 50% 57%,#a17bff 0%,#7243ee 35%,#44219685 58%,transparent 90%)}
-.portrait img{width:100%;display:block;position:absolute;bottom:0;mask-image:linear-gradient(black 63%,transparent 98%);clip-path:polygon(34.2% 19.8%,34.8% 15.4%,36.2% 10.6%,37.8% 8.8%,42.6% 6.2%,46.6% 4.8%,50.2% 5.4%,54.4% 7.4%,56.4% 9.4%,57.4% 11.6%,60.4% 15%,60.8% 16.8%,59.4% 18.2%,59.2% 24%,60.4% 23.8%,61% 26.8%,60.8% 31.8%,58.8% 32.6%,58.2% 32.6%,56.8% 36.2%,56.6% 43%,58.2% 44.4%,61.8% 49.6%,72.6% 53.6%,76% 57%,80% 67.2%,80% 72%,84.4% 82.4%,85% 98%,84% 100%,26.8% 100%,27.8% 94.6%,26.2% 90.8%,26.2% 88.6%,22.6% 81.4%,20.6% 75.8%,21.2% 69.4%,20% 61.2%,20.2% 57%,22.6% 53.6%,25.6% 51.8%,36.4% 47%,39% 42%,40.4% 41.6%,39.8% 36%,38.4% 33.2%,36.2% 33.8%,34.8% 29.8%,34.8% 25.6%,35.6% 25.2%)}
-.intro,.role{position:absolute;top:25%;margin:0;line-height:1.04;font-weight:700;letter-spacing:-.055em}
-.intro{left:3%;font-size:clamp(64px,7.2vw,108px)}
-.role{right:0;font-size:clamp(36px,4vw,58px);text-align:left}
-small{display:block;font-size:clamp(18px,1.8vw,26px);letter-spacing:-.035em;font-weight:400;color:var(--purple);margin-bottom:10px}
-.role strong{background:linear-gradient(110deg,#ccbeff,#8b5af4);background-clip:text;color:transparent}
-.location,.social,.explore{position:absolute;left:3%}
-.location{top:calc(25% + clamp(64px,7.2vw,108px) + 47px);font-size:13px;color:#b2adbf;letter-spacing:.1em;text-transform:uppercase}
-.social,.explore{bottom:10%;font-size:14px}
-.social{gap:22px}.explore{left:auto;right:2%;font-weight:bold;border-bottom:1px solid #a47bff;padding:6px 0}
-.content,footer{padding:80px 0;border-top:1px solid var(--line)}
-h2,h3,p{margin:0}
-h2{font-size:clamp(34px,4vw,62px);line-height:1.14;letter-spacing:-.05em;margin-bottom:30px}
-h3{font-size:23px;letter-spacing:-.035em}
-p,footer{color:#c0bbcb}
-.description{max-width:780px;font-size:clamp(18px,1.7vw,24px)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 5%}
-.card{border-left:2px solid #8a59ed;padding-left:20px}
-.video-container{aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#161321}
-iframe{width:100%;height:100%;border:0}
-.button-group{gap:14px;flex-wrap:wrap}
-.btn,.btn-outline{display:inline-block;border-radius:30px;margin-top:18px;padding:11px 21px;border:1px solid #7957ab;font-size:15px}
-.btn{background:#bea6ff;color:#130928;font-weight:bold}
-.btn:hover,.btn-outline:hover{background:white;color:#130928}
-article{padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr}
-footer{padding:28px 0;font-size:14px}footer a{color:var(--purple)}
-@media(max-width:960px){
-.stage{height:560px}.portrait{height:auto;width:76%;bottom:5%}.intro{font-size:6.8vw;left:0}.role{font-size:3.7vw}.location{left:0;top:calc(25% + 6.8vw + 45px);font-size:11px}}
-@media(max-width:740px){
-nav,.stage,.content,footer{width:90%}
-nav{height:72px;font-size:13px;gap:8px}.links{gap:14px}.brand{font-size:19px}
-.stage{display:flex;flex-direction:column;align-items:center;height:auto;padding:28px 0 38px}
-.stage>*{position:static;transform:none}
-.intro{font-size:clamp(58px,14vw,86px);text-align:center}
-small{font-size:18px;margin-bottom:4px}
-.portrait{position:relative;left:auto;bottom:auto;width:100%;max-width:420px;overflow:hidden;margin-top:5px}
-.role{position:relative;top:auto;right:auto;text-align:center;font-size:clamp(31px,7vw,44px);margin-top:-5%}
-.role small,.role br{display:none}
-.location{margin:14px 0}.social{order:5;margin-top:20px}.explore{order:4}
-.grid,article{grid-template-columns:1fr}.content{padding:50px 0}.button-group{gap:0 10px}
-}
-@media(max-width:390px){.links{gap:10px}nav{font-size:12px}.brand{font-size:17px}.role{font-size:27px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body>
+<link rel="stylesheet" href="style.css"></head><body id="top"><a class="skip-link" href="#main">Skip to content</a>
 <header id="home">
-<nav><a class="brand" href="#home">Danish<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main navigation"><a class="brand" href="index.html">Danish<span>.</span></a><div class="links"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="work.html">My Work</a><a href="showreel.html">Showreel</a><a href="gallery.html">BTS Gallery</a><a href="skills.html">Skills &amp; Resume</a><a href="contact.html">Contact</a></div></nav>
 <div class="stage">
 <h1 class="intro"><small>Hello, I’m</small>Danish</h1>
 <div class="portrait"><img src="danish.png" alt="Danish wearing a navy cap and glasses" fetchpriority="high"></div>
-<p class="role" style="color:white"><small>Creative</small><strong>Video Editor</strong> <br>&amp; Filmmaker</p>
+<p class="role" style="color:white"><strong>Video Editor</strong> <br>&amp; Filmmaker</p>
 <span class="location">Bhopal, India</span>
 <div class="social"><a href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g">YouTube</a><a href="https://github.com/selkuvo">GitHub</a></div>
-<a class="explore" href="#work">Explore my work ↓</a>
-</div></header>
+<a class="explore" href="work.html">Explore my work →</a>
+</div></header><main id="main">
 <!-- ABOUT -->
 
 <section class="content" id="about">
@@ -87,7 +27,7 @@ small{font-size:18px;margin-bottom:4px}
         On two short films, I assisted the art department and followed the crew behind the scenes. I’m currently studying through NIOS and learning web development.
     </p>
 
-</section>
+<a class="link-more" href="about.html">More about me →</a></section>
 
 <!-- SKILLS -->
 
@@ -125,7 +65,7 @@ small{font-size:18px;margin-bottom:4px}
 
     </div>
 
-</section>
+<a class="link-more" href="skills.html">View skills &amp; resume →</a></section>
 
 <!-- SELECTED WORK -->
 
@@ -135,8 +75,7 @@ small{font-size:18px;margin-bottom:4px}
         Selected <span class="gold">Work</span>
     </h2>
 
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/YdPCNIrlp2c" title="Featured video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<div class="button-group"><a class="btn" href="https://youtu.be/YdPCNIrlp2c">Watch on YouTube</a><a class="btn-outline" href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g">Visit YouTube Channel</a></div>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/YdPCNIrlp2c" title="Danish's featured YouTube video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="button-group"><a class="btn" href="https://youtu.be/YdPCNIrlp2c">Watch on YouTube</a><a class="btn-outline" href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g">Visit YouTube Channel</a></div>
 <h2 class="heading" style="margin-top:60px">Project <span class="gold">Experience</span></h2>
 <article><h3>Street Plays</h3><p>Worked on four street-play
                     video projects.</p></article>
@@ -147,8 +86,8 @@ small{font-size:18px;margin-bottom:4px}
 <article><h3>Event Videos</h3><p>Event video production
                     and mobile videography.</p></article>
 <article><h3>Theatre</h3><p>Sound and music preparation
-                    and live performance sound management.</p></article></section>
-<!-- GALLERY -->
+                    and live performance sound management.</p></article><a class="link-more" href="work.html">View all projects →</a> <a class="link-more" style="margin-left:16px" href="showreel.html">Showreel →</a></section>
+<section class="content"><h2>Behind the <span class="gold">Scenes</span></h2><p class="description">Film production, camera setups and art department experience.</p><a class="link-more" href="gallery.html">View BTS gallery →</a></section>
 <!-- CONTACT -->
 
 <section class="content" id="contact">
@@ -159,7 +98,7 @@ small{font-size:18px;margin-bottom:4px}
 
     <div class="contact-box">
 
-        <h3>Let's Create Something Together.</h3>
+        
 
         <p>
             Open to video editing, filmmaking and
@@ -178,21 +117,11 @@ small{font-size:18px;margin-bottom:4px}
         </a>
         <a class="btn-outline" href="https://github.com/selkuvo">GitHub Profile</a>
 
-    </div>
+    <a class="link-more" href="contact.html">Contact details →</a></div>
 
 </section>
 
-<!-- FOOTER -->
-
-<footer>
-
-    <a href="#home">Back to top ↑</a><br>© 2026 DANISH | Video Editor & Filmmaker
-
-    <br>
-
-    Learn More. Create More. Improve Every Day.
-
-</footer>
+</main><footer><a href="#top">Back to top ↑</a><span>© 2026 DANISH | Video Editor &amp; Filmmaker</span></footer>
 
 </body>
 </html>
