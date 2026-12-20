@@ -7,6 +7,7 @@
 <title>DANISH | Video Editor & Filmmaker</title>
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -23,6 +24,8 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.7;
 }
+
+/* NAVIGATION */
 
 nav {
     display: flex;
@@ -47,13 +50,14 @@ nav a {
     text-decoration: none;
     margin-right: 18px;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 nav a:hover {
     color: #d4af37;
 }
 
-/* HOME SECTION */
+/* HOME */
 
 .hero {
     min-height: 85vh;
@@ -111,6 +115,8 @@ nav a:hover {
     margin: 20px 0;
 }
 
+/* BUTTONS */
+
 .btn {
     display: inline-block;
     background: #d4af37;
@@ -120,13 +126,37 @@ nav a:hover {
     font-weight: bold;
     margin-top: 15px;
     border-radius: 4px;
+    transition: 0.3s;
 }
 
 .btn:hover {
     background: #f0ce65;
 }
 
-/* CONTENT SECTIONS */
+.btn-outline {
+    display: inline-block;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #d4af37;
+    color: #090909;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* CONTENT */
 
 section.content {
     padding: 75px 8%;
@@ -178,6 +208,142 @@ section.content {
     font-size: 15px;
 }
 
+/* FEATURED VIDEO */
+
+.featured-video {
+    max-width: 900px;
+    margin: 30px auto 50px;
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000000;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: none;
+    top: 0;
+    left: 0;
+}
+
+.video-info {
+    padding: 25px;
+}
+
+.video-info h3 {
+    color: #d4af37;
+    font-size: 23px;
+}
+
+.video-info p {
+    color: #bbbbbb;
+    margin-top: 8px;
+}
+
+/* PROJECT CARDS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 280px), 1fr)
+    );
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.project-card {
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-6px);
+}
+
+.project-preview {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(
+        135deg, #252525, #101010
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #303030;
+}
+
+.project-icon {
+    font-size: 48px;
+    color: #d4af37;
+}
+
+.preview-text {
+    color: #999999;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.project-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.project-info p {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+.coming-soon {
+    display: inline-block;
+    margin-top: 15px;
+    color: #999999;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: #151515;
+    border: 1px solid #303030;
+    padding: 35px;
+    border-radius: 10px;
+    max-width: 800px;
+}
+
+.contact-box p {
+    margin-top: 15px;
+    color: #bbbbbb;
+}
+
+/* FOOTER */
+
 footer {
     text-align: center;
     padding: 30px;
@@ -185,7 +351,7 @@ footer {
     font-size: 13px;
 }
 
-/* MOBILE RESPONSIVE DESIGN */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 900px) {
 
@@ -214,6 +380,10 @@ footer {
     .hero h2 {
         font-size: 25px;
     }
+
+    .hero .button-group {
+        justify-content: center;
+    }
 }
 
 @media (max-width: 600px) {
@@ -235,6 +405,14 @@ footer {
     section.content {
         padding: 50px 6%;
     }
+
+    .contact-box {
+        padding: 25px;
+    }
+
+    .video-info {
+        padding: 20px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -243,11 +421,16 @@ footer {
         scroll-behavior: auto;
     }
 
-    .card {
+    .card,
+    .project-card,
+    .btn,
+    .btn-outline,
+    nav a {
         transition: none;
     }
 
-    .card:hover {
+    .card:hover,
+    .project-card:hover {
         transform: none;
     }
 }
@@ -257,7 +440,10 @@ footer {
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
+
     <div class="logo">DANISH.</div>
 
     <div>
@@ -267,6 +453,7 @@ footer {
         <a href="#work">Work</a>
         <a href="#contact">Contact</a>
     </div>
+
 </nav>
 
 <!-- HOME -->
@@ -275,7 +462,9 @@ footer {
 
     <div class="hero-text">
 
-        <div class="tag">VISUAL STORYTELLER</div>
+        <div class="tag">
+            VISUAL STORYTELLER
+        </div>
 
         <h1>DANISH</h1>
 
@@ -286,9 +475,17 @@ footer {
             Based in Bhopal, India.
         </p>
 
-        <a class="btn" href="#work">
-            Explore My Work
-        </a>
+        <div class="button-group">
+
+            <a class="btn" href="#work">
+                Explore My Work
+            </a>
+
+            <a class="btn-outline" href="#contact">
+                Contact Me
+            </a>
+
+        </div>
 
     </div>
 
@@ -359,7 +556,7 @@ footer {
 
 </section>
 
-<!-- WORK -->
+<!-- SELECTED WORK -->
 
 <section class="content" id="work">
 
@@ -367,44 +564,218 @@ footer {
         Selected <span class="gold">Work</span>
     </h2>
 
-    <div class="grid">
+    <p class="description">
+        Explore selected videos, creative projects,
+        filmmaking and production experiences.
+    </p>
 
-        <div class="card">
-            <h3>01 — Street Plays</h3>
-            <p>Worked on four street-play video projects.</p>
+    <!-- FEATURED YOUTUBE VIDEO -->
+
+    <div class="featured-video">
+
+        <div class="video-container">
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/YdPCNIrlp2c"
+                title="Featured YouTube Video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
         </div>
 
-        <div class="card">
-            <h3>02 — Short Films</h3>
-            <p>Practical Art Department experience
-            in two short-film projects.</p>
-        </div>
+        <div class="video-info">
 
-        <div class="card">
-            <h3>03 — Podcasts</h3>
-            <p>Video content creation and editing
-            for Unfiltered GenZ.</p>
-        </div>
+            <h3>Featured Video</h3>
 
-        <div class="card">
-            <h3>04 — Event Videos</h3>
-            <p>Event video production and mobile videography.</p>
-        </div>
+            <p>
+                Explore the featured video on YouTube.
+            </p>
 
-        <div class="card">
-            <h3>05 — Theatre</h3>
-            <p>Sound and music preparation and
-            live performance sound management.</p>
+            <a class="btn-outline"
+               href="https://youtu.be/YdPCNIrlp2c"
+               target="_blank"
+               rel="noopener noreferrer">
+               Watch on YouTube
+            </a>
+
         </div>
 
     </div>
 
-    <a class="btn"
-       href="https://sites.google.com/view/progenz/home"
-       target="_blank"
-       rel="noopener noreferrer">
-       View Existing Portfolio
-    </a>
+    <h2 class="heading">
+        My <span class="gold">Projects</span>
+    </h2>
+
+    <div class="project-grid">
+
+        <!-- PROJECT 01 -->
+
+        <div class="project-card">
+
+            <div class="project-preview">
+                <div class="project-icon">🎭</div>
+                <div class="preview-text">
+                    PROJECT PREVIEW
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>01 — Street Plays</h3>
+                <p>
+                    Worked on four street-play
+                    video projects.
+                </p>
+                <span class="coming-soon">
+                    PREVIEW COMING SOON
+                </span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 02 -->
+
+        <div class="project-card">
+
+            <div class="project-preview">
+                <div class="project-icon">🎬</div>
+                <div class="preview-text">
+                    PROJECT PREVIEW
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>02 — Short Films</h3>
+                <p>
+                    Practical Art Department experience
+                    in two short-film projects.
+                </p>
+                <span class="coming-soon">
+                    PREVIEW COMING SOON
+                </span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 03 -->
+
+        <div class="project-card">
+
+            <div class="project-preview">
+                <div class="project-icon">🎙️</div>
+                <div class="preview-text">
+                    PROJECT PREVIEW
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>03 — Podcasts</h3>
+                <p>
+                    Video content creation and editing
+                    for Unfiltered GenZ.
+                </p>
+                <span class="coming-soon">
+                    PREVIEW COMING SOON
+                </span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 04 -->
+
+        <div class="project-card">
+
+            <div class="project-preview">
+                <div class="project-icon">📹</div>
+                <div class="preview-text">
+                    PROJECT PREVIEW
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>04 — Event Videos</h3>
+                <p>
+                    Event video production
+                    and mobile videography.
+                </p>
+                <span class="coming-soon">
+                    PREVIEW COMING SOON
+                </span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 05 -->
+
+        <div class="project-card">
+
+            <div class="project-preview">
+                <div class="project-icon">🎧</div>
+                <div class="preview-text">
+                    PROJECT PREVIEW
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>05 — Theatre</h3>
+                <p>
+                    Sound and music preparation
+                    and live performance sound management.
+                </p>
+                <span class="coming-soon">
+                    PREVIEW COMING SOON
+                </span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 06 -->
+
+        <div class="project-card">
+
+            <div class="project-preview">
+                <div class="project-icon">🎥</div>
+                <div class="preview-text">
+                    UPCOMING PROJECTS
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>06 — Upcoming Projects</h3>
+                <p>
+                    Space for future creative projects
+                    and filmmaking experiences.
+                </p>
+                <span class="coming-soon">
+                    COMING SOON
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PORTFOLIO AND YOUTUBE LINKS -->
+
+    <div class="button-group">
+
+        <a class="btn"
+           href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g"
+           target="_blank"
+           rel="noopener noreferrer">
+           Visit YouTube Channel
+        </a>
+
+        <a class="btn-outline"
+           href="https://sites.google.com/view/progenz/home"
+           target="_blank"
+           rel="noopener noreferrer">
+           View Existing Portfolio
+        </a>
+
+    </div>
 
 </section>
 
@@ -416,19 +787,40 @@ footer {
         Let's <span class="gold">Connect</span>
     </h2>
 
-    <p class="description">
-        Open to video editing, filmmaking and
-        creative collaboration opportunities.
-    </p>
+    <div class="contact-box">
 
-    <p>Bhopal, Madhya Pradesh, India.</p>
+        <h3>Let's Create Something Together.</h3>
+
+        <p>
+            Open to video editing, filmmaking and
+            creative collaboration opportunities.
+        </p>
+
+        <p>
+            Location: Bhopal, Madhya Pradesh, India.
+        </p>
+
+        <a class="btn"
+           href="https://www.youtube.com/channel/UC5DwqpUHpjs6_v2v-gUeT3g"
+           target="_blank"
+           rel="noopener noreferrer">
+           Visit YouTube Channel
+        </a>
+
+    </div>
 
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
     © 2026 DANISH | Video Editor & Filmmaker
+
     <br>
+
     Learn More. Create More. Improve Every Day.
+
 </footer>
 
 </body>
